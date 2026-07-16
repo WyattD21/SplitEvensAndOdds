@@ -1,5 +1,5 @@
-# Linked List Splitter
+# Split Evens and Odds
 
-A custom templated linked-list implementation that separates an integer list into even and odd lists. The new `index.html` visualizes every node, link, and destination list for editable input.
+This project uses a custom linked-list class to divide a list of integers into separate even and odd lists.
 
-Open the HTML file directly for the visualizer. Build the original C++ implementation with the included CMake project.
+The C++ program accepts values until `-999` is entered. Open `index.html` to enter a list and see the original, even, and odd linked lists on screen.
